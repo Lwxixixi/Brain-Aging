@@ -3,6 +3,8 @@ This repository contains the source code for the data analysis and machine learn
 
 📂 Repository Structure
 The codebase is organized into two main modules corresponding to the study's analytical workflow:
+
+```text
 .
 ├── DTI-ALPS Association/          # Part 1: Analysis of factors influencing DTI-ALPS
 │   ├── 1_Data_processing.py       # Data cleaning and missing value imputation
@@ -16,3 +18,4 @@ The codebase is organized into two main modules corresponding to the study's ana
 │   └── visualize_predictions.py   # Visualization of predicted age vs. chronological age
 │
 └── README.md
+```
