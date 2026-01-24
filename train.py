@@ -42,8 +42,7 @@ for fold, (train_index, test_index) in enumerate(kf.split(x_healthy)):
     y_train_healthy, y_test_healthy = y_healthy[train_index], y_healthy[test_index]
 
     ids_healthy_train, ids_healthy_test = ids_healthy[train_index], ids_healthy[test_index]
-
-    # 训练xgboost模型
+    
     model = XGBRegressor(seed=27,
                          alpha=0.1,
                          max_depth=3,
@@ -67,3 +66,4 @@ for fold, (train_index, test_index) in enumerate(kf.split(x_healthy)):
     r2_healthy_list.append(r2_healthy)
 
     print(f'Fold {fold + 1}: MAE (Healthy)={mae_healthy:.4f}')
+
