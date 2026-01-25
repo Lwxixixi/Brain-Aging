@@ -7,7 +7,7 @@ The codebase is organized into two main modules corresponding to the study's ana
 ```text
 .
 ├── Population characteristics/    # Baseline Description (R)
-│   └── Population_characteristics.R # Generates Table 1 (Demographics for all cohorts)
+│   └── Population_characteristics.R # Generates Table S1 (Demographics for all cohorts)
 │
 ├── I. DTI-ALPS Association/       # Part 1: Determinants of DTI-ALPS
 │   ├── 1_Data_processing.py       # Data cleaning and imputation (Python)
